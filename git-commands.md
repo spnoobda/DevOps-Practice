@@ -10,6 +10,14 @@ git --version        : Checks the version of git installed
 
 git init             : Initialises any directory created locally as git repo
 
+git clone <https link> : Clones the remote repositories into local (Used for bringing all remote repos to local)
+
+git remote -v : shows the origin point (http/ssh/pat)
+
+git remote set-url origin  <ssh link> : sets the origin to ssh (helps to create ssh connection)
+
+git restore
+
 
 ================
 BASIC WORKFLOW
@@ -20,5 +28,13 @@ git add <filename>      : Stages a file (From untracked to staging)
 git commit -m "message" : Commits all the files which were staged (From staging to tracked)
 
  
+================
+VIEWING CHANGES
+================
 
+git branch : shows the branches and the branch we are in
+
+git status : shows uncommitted changes in staging area
+
+git log : shows commit history
 
